@@ -1,0 +1,3 @@
+# test/sim/maps/riesgo_rodeo.txt — Mapa ASCII: celdas de alto riesgo
+#
+# TODO: Definir mapa y capa de riesgo que obliga a rodear aunque sea más largo

@@ -1,0 +1,3 @@
+# test/sim/maps/habitacion_escombros.txt — Mapa ASCII: habitación con escombros
+#
+# TODO: Dibujar mapa 40x40 con celdas D que obligan a decidir rodear vs. despejar

@@ -1,0 +1,3 @@
+# test/sim/maps/pasillo.txt — Mapa ASCII: pasillo
+#
+# TODO: Dibujar mapa 40x40 (# obstáculo, . libre, ? desconocido, D escombro, V víctima, R robot)

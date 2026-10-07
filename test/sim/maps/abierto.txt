@@ -1,0 +1,3 @@
+# test/sim/maps/abierto.txt — Mapa ASCII: espacio abierto
+#
+# TODO: Dibujar mapa 40x40 sin obstáculos (A* vs. BFS en nodos expandidos)
